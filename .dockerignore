@@ -1,0 +1,13 @@
+.git
+**/.env
+**/.env.*
+**/.work-local
+**/.venv
+**/__pycache__
+**/node_modules
+**/dist
+backend/tests
+backend/work_*.py
+*.md
+*.ipynb
+_backup_*
